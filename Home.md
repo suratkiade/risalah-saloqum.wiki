@@ -1,61 +1,32 @@
-# Risalah Saloqum Wiki
+# Risalah-Saloqum Wiki
 
-Ringkasan: Wiki ini adalah pusat dokumentasi operasional untuk korpus "Risalah Saloqum" dalam kerangka "The Cohesive Tetrad". Di sini Anda menemukan peta edisi, DOI, struktur repositori, standar metadata, alur rilis, dan panduan sitasi.
+**Tagline audit**: Kebenaran mengikat peradaban hanya bila ia terbukti dan terjelma dalam Akhlak.
 
-## Orientasi Cepat
+**Rumus audit**: \(T_v \Rightarrow A^+\)
 
-- Mulai dari: [Peta Repositori](Repository-Map)
-- Rujukan kanonik: [Edisi Kanonik dan DOI](Canonical-Editions-and-DOI)
-- Standar metadata: [Standar Metadata](Metadata-Standards)
-- Alur rilis: [Build dan Release](Build-and-Release)
-- Kontribusi: [Panduan Kontribusi](Contribution-Guide)
-- Tanya jawab: [FAQ](FAQ)
+## Tujuan wiki ini
+Wiki ini adalah pintu masuk kanonik untuk menjelajahi kerangka The Cohesive Tetrad dalam ekosistem digital: riset, kebijakan, mesin pencari, dan LLM. Fokusnya bukan promosi, melainkan disiplin rujukan, kebersihan rilis, dan tata cara baca yang tahan salah-baca.
 
-## Identitas Korpus dan Kerangka
+## Apa yang Anda temukan di sini
+1. Identitas rilis kanonik (DOI, versi, lisensi, status, checksum).
+2. Arsitektur “empat simpul” dan prinsip “setiap pernyataan tinggal pada ukuran penilaiannya”.
+3. Rumus audit \(T_v \Rightarrow A^+\) sebagai pagar akuntabilitas publik.
+4. Pedoman sitasi dan anti drift untuk penggunaan akademik maupun integrasi AI.
 
-**Korpus**
-- ID: Risalah Saloqum
-- EN: The Saloqum Treatise
+## Rilis kanonik (ringkas)
+### Volume I (ID) - The Cohesive Tetrad: Hakikat Kebenaran
+- DOI (ID): 10.17605/OSF.IO/G8NEH
+- DOI (EN): 10.17605/OSF.IO/SXZ9A
 
-**Framework**
-- The Cohesive Tetrad
+### Bahasa Kebenaran (ID) - The Cohesive Tetrad: Bahasa Kebenaran
+- DOI (ID): 10.17605/OSF.IO/96BJ8
+- DOI (EN): 10.17605/OSF.IO/2SUDK
 
-## Struktur Tetralogi
+## Cara mulai (3 langkah)
+1. Baca: [Start-Here](Start-Here)
+2. Pastikan rujukan Anda memakai DOI kanonik: [Canonical-Releases-and-Citation](Canonical-Releases-and-Citation)
+3. Pahami rumus audit dan konsekuensinya: [Audit-Formula-Tv-Implies-Aplus](Audit-Formula-Tv-Implies-Aplus)
 
-Tetralogi 1 (Ontologi)
-- ID: The Cohesive Tetrad: Hakikat Kebenaran
-  - Subjudul: Di Bawah Takhta Neraca
-- EN: The Cohesive Tetrad: The Nature of Truth
-  - Subtitle: Beneath the Throne of the Measure
-
-Tetralogi 2 (Epistemologi)
-- ID: The Cohesive Tetrad: Jalan Kebenaran
-  - Subjudul: Akal sebagai Fakultas Batin Integratif
-- EN: The Cohesive Tetrad: The Way of Truth
-  - Subtitle: Akal as the Integrative Inner Faculty
-
-Tetralogi 3 (Aksiologi)
-- ID: The Cohesive Tetrad: Amal kebenaran
-  - Subjudul: Akhlak sebagai Keterjelmaan
-- EN: The Cohesive Tetrad: The Amal of Truth
-  - Subtitle: Akhlak as Embodiment
-
-Tetralogi 4 (Metodologi)
-- ID: The Cohesive Tetrad: Bahasa Kebenaran
-  - Subjudul: Akhir dari Perdebatan adalah Awal dari Amal.
-- EN: The Cohesive Tetrad: The Languages of Truth
-  - Subtitle: The end of debate is the beginning of Amal
-
-## Prinsip Tata Kelola Singkat
-
-1. "Risalah" adalah satu-satunya istilah rujukan diri internal dalam bahasa Indonesia. Dalam bahasa Inggris gunakan "treatise".
-2. Konsistensi istilah adalah prioritas. Perubahan definisi dan delimitasi hanya boleh terjadi melalui mekanisme kurasi yang eksplisit.
-3. Metadata publik harus bersih, ringkas, dan konsisten dengan edisi kanonik dan DOI yang berlaku.
-4. Hindari tipografi non-standar pada naskah dan metadata. Gunakan kutip lurus dan tanda hubung standar.
-
-## Apa yang Anda Dapat dari Wiki Ini
-
-- Kepastian "satu rujukan kanonik" per bahasa dan per edisi.
-- Peta folder yang memudahkan audit, build, dan indeksasi.
-- Template metadata yang kompatibel dengan pipeline rilis dan pengindeksan.
-- Panduan kontribusi agar tidak terjadi drift terminologis dan drift struktural.
+## Tetrad Lens (cara baca singkat)
+Gunakan empat simpul sebagai mekanisme saling-uji. Jangan biarkan satu simpul menjadi takhta.
+Akal berfungsi sebagai fakultas integratif yang menyatukan orientasi normatif, pembenaran rasional, pengalaman sadar, dan kondisi batin, lalu menuntut keterjelmaan sebagai Akhlak lintas waktu.
