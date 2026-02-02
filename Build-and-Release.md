@@ -1,4 +1,4 @@
-```md
+
 # Build and Release
 
 Meta description: Panduan build dan rilis untuk Risalah Saloqum dalam kerangka The Cohesive Tetrad. Halaman ini mengunci alur source-to-site, pembaruan submodule, validasi metadata, pembuatan paket rilis, verifikasi checksum, serta deployment GitHub Pages agar rilis bersih, auditabel, ramah mesin pencari, dan ramah LLM.
