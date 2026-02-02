@@ -276,7 +276,6 @@ Catatan: JSON-LD di bawah ini bersifat minimal, stabil, dan aman untuk dipakai s
   ]
 }
 
----
 ## Panduan pemakaian
 
 1. Jika Anda menerapkan JSON-LD ini untuk edisi lain, ubah hanya field berikut:
