@@ -27,6 +27,8 @@ primary_key: doi
 # Risalah Saloqum Wiki
 ## The Cohesive Tetrad
 
+> "Kebenaran mengikat peradaban hanya bila ia terbukti dan terjelma dalam
+Akhlak." <!-- :contentReference[oaicite:0]{index=0} -->
 > "Akhir dari Perdebatan adalah Awal dari Amal." <!-- :contentReference[oaicite:0]{index=0} -->
 
 Wiki ini adalah **gerbang navigasi** bagi rilis kanonik *Risalah Saloqum* dalam kerangka **The Cohesive Tetrad**, disusun agar:
