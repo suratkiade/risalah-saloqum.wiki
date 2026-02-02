@@ -1,3 +1,31 @@
+---
+title: "FAQ"
+description: "FAQ Risalah Saloqum berbasis rilis dan metadata yang dinyatakan pada naskah rilis. Fokus pada identitas rilis, DOI, relasi ID-EN, anti-drift, dan tesis kunci yang dinyatakan."
+keywords:
+  - risalah saloqum
+  - the cohesive tetrad
+  - hakikat kebenaran
+  - bahasa kebenaran
+  - DOI
+  - edisi kanonik
+  - authorized translation
+  - jurang is-ought
+  - kedaulatan metrik
+  - auditabilitas publik
+  - akhlak
+  - akal
+  - sabda
+  - logika
+  - qualia
+  - mistika
+  - checksum SHA-256
+page_role: faq
+primary_key: doi
+canonical_language: id
+en_role: authorized_translation
+anti_drift: "identity clause; label derivatives explicitly; forbid silent edits"
+---
+
 # FAQ Risalah Saloqum (The Cohesive Tetrad)
 
 ## 1) Apa rilis kanonik untuk "The Cohesive Tetrad: Hakikat Kebenaran" dan apa DOI-nya?
