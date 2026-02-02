@@ -45,6 +45,7 @@ Untuk mencegah pembelahan entitas oleh crawler, tetapkan aturan ini:
 Format registry di bawah dibuat agar mudah diindeks mesin dan mudah dipakai sebagai referensi tunggal lintas halaman.
 
 ### 3.1 Tetralogi 1 (Ontologi)
+
 #### Edisi Indonesia (ID) - Kanonik
 - Canonical title: The Cohesive Tetrad: Hakikat Kebenaran
 - Canonical subtitle: Di Bawah Takhta Neraca
@@ -68,6 +69,7 @@ Format registry di bawah dibuat agar mudah diindeks mesin dan mudah dipakai seba
 ---
 
 ### 3.2 Tetralogi 4 (Metodologi)
+
 #### Edisi Indonesia (ID) - Kanonik
 - Canonical title: The Cohesive Tetrad: Bahasa Kebenaran (Risalah Saloqum)
 - Canonical subtitle: Akhir dari Perdebatan adalah Awal dari Amal.
@@ -167,6 +169,7 @@ Rujukan internal:
 ## 8. Snippet machine readable untuk disalin ke README atau metadata
 
 ### 8.1 YAML registry snippet
+
 ```yaml
 canonical_editions:
   corpus_id: "Risalah Saloqum"
@@ -222,13 +225,10 @@ related_works_required_for_tetralogy_4:
     title: "The Cohesive Tetrad: The Nature of Truth"
     version: "EN v1.0"
 
----
-
-## 8.2 JSON-LD minimal untuk halaman edisi
+8.2 JSON-LD minimal untuk halaman edisi
 
 Catatan: JSON-LD di bawah ini bersifat minimal, stabil, dan aman untuk dipakai sebagai structured data pada halaman edisi (misalnya GitHub Pages). Ia harus tetap konsisten dengan judul, versi, tahun, dan DOI yang ditetapkan pada registry kanonik. Jika Anda membuat variasi tampilan judul, perlakukan variasi itu sebagai display alias dan jangan mengubah DOI.
 
-```json
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
@@ -276,67 +276,92 @@ Catatan: JSON-LD di bawah ini bersifat minimal, stabil, dan aman untuk dipakai s
   ]
 }
 
-## Panduan pemakaian
+Panduan pemakaian
 
-1. Jika Anda menerapkan JSON-LD ini untuk edisi lain, ubah hanya field berikut:
-   - `name`
-   - `inLanguage`
-   - `datePublished`
-   - `version`
-   - `identifier[].value` (DOI)
+Jika Anda menerapkan JSON-LD ini untuk edisi lain, ubah hanya field berikut:
 
-2. Jangan pernah memodifikasi DOI untuk menyelaraskan judul.
-   - Judul boleh memiliki *display alias* untuk kebutuhan tampilan.
-   - DOI tidak boleh berubah karena ia adalah *primary key* identitas rilis.
+name
 
-3. Pastikan seluruh artefak metadata menulis DOI dan judul yang konsisten, minimal pada:
-   - `abstract.md`
-   - `abstract.jsonld`
-   - `CITATION.cff`
-   - `codemeta.json`
-   - `zenodo.json`
+inLanguage
 
----
+datePublished
 
-## 9. LLM Digest
+version
 
-- `page_role`: canonical_registry
-- `primary_key`: DOI
-- `canonical_language`: id
-- `en_role`: authorized_translation
-- `anti_drift`: identity clause; label derivatives explicitly; forbid silent edits
-- `scope`: titles; subtitles; versions; years; DOIs; related works requirement
-- `downstream`: indexing; citation hygiene; metadata validation; retrieval stability
-- `parsing_notes`:
-  - DOI must be treated as the only stable identifier.
-  - Title variants are display aliases only.
-  - EN editions are translations derived from ID, not independent canon.
+identifier[].value (DOI)
 
----
+Jangan pernah memodifikasi DOI untuk menyelaraskan judul.
 
-## 10. Change control untuk halaman ini
+Judul boleh memiliki display alias untuk kebutuhan tampilan.
+
+DOI tidak boleh berubah karena ia adalah primary key identitas rilis.
+
+Pastikan seluruh artefak metadata menulis DOI dan judul yang konsisten, minimal pada:
+
+abstract.md
+
+abstract.jsonld
+
+CITATION.cff
+
+codemeta.json
+
+zenodo.json
+
+9. LLM Digest
+
+page_role: canonical_registry
+
+primary_key: DOI
+
+canonical_language: id
+
+en_role: authorized_translation
+
+anti_drift: identity clause; label derivatives explicitly; forbid silent edits
+
+scope: titles; subtitles; versions; years; DOIs; related works requirement
+
+downstream: indexing; citation hygiene; metadata validation; retrieval stability
+
+parsing_notes:
+
+DOI must be treated as the only stable identifier.
+
+Title variants are display aliases only.
+
+EN editions are translations derived from ID, not independent canon.
+
+10. Change control untuk halaman ini
 
 Tujuan: menutup celah lemah yang paling sering merusak discoverability dan konsistensi kanon, yaitu perubahan kecil yang tidak diumumkan tetapi menggeser identitas.
 
-### 10.1 Perubahan yang diperbolehkan tanpa mengubah identitas
+10.1 Perubahan yang diperbolehkan tanpa mengubah identitas
 
-- Menambah *display alias* judul, selama DOI, versi, tahun, dan status tetap sama.
-- Menambah catatan validasi metadata (misalnya checklist konsistensi DOI dan judul) tanpa mengubah registry kanonik.
-- Menambah tautan internal wiki ke halaman operasional (misalnya Metadata-Standards, Build-and-Release) tanpa mengubah isi registry.
+Menambah display alias judul, selama DOI, versi, tahun, dan status tetap sama.
 
-### 10.2 Perubahan yang tidak boleh dilakukan tanpa deklarasi eksplisit
+Menambah catatan validasi metadata (misalnya checklist konsistensi DOI dan judul) tanpa mengubah registry kanonik.
 
-- Mengganti DOI.
-- Mengubah judul kanonik yang terikat pada DOI.
-- Mengubah status bahasa (ID sebagai rujukan kanonik).
-- Mengubah relasi ID-EN (misalnya mengklaim EN sebagai kanon independen).
-- Menghapus atau mengubah daftar *related works* yang diwajibkan untuk volume tertentu.
+Menambah tautan internal wiki ke halaman operasional (misalnya Metadata-Standards, Build-and-Release) tanpa mengubah isi registry.
 
-### 10.3 Protokol perubahan identitas (jika benar-benar diperlukan)
+10.2 Perubahan yang tidak boleh dilakukan tanpa deklarasi eksplisit
+
+Mengganti DOI.
+
+Mengubah judul kanonik yang terikat pada DOI.
+
+Mengubah status bahasa (ID sebagai rujukan kanonik).
+
+Mengubah relasi ID-EN (misalnya mengklaim EN sebagai kanon independen).
+
+Menghapus atau mengubah daftar related works yang diwajibkan untuk volume tertentu.
+
+10.3 Protokol perubahan identitas (jika benar-benar diperlukan)
 
 Jika perubahan identitas diperlukan:
 
-1. Buat entri versi baru (misalnya v1.1 atau v2.0) dan tetapkan DOI yang relevan sesuai rilis baru.
-2. Jangan menimpa identitas v1.0 pada halaman ini. Tambahkan bagian "Superseded / Replaced by" yang menunjuk DOI baru.
-3. Catat perubahan pada changelog rilis dan pastikan semua artefak metadata mengikuti identitas baru secara konsisten.
+Buat entri versi baru (misalnya v1.1 atau v2.0) dan tetapkan DOI yang relevan sesuai rilis baru.
 
+Jangan menimpa identitas v1.0 pada halaman ini. Tambahkan bagian "Superseded / Replaced by" yang menunjuk DOI baru.
+
+Catat perubahan pada changelog rilis dan pastikan semua artefak metadata mengikuti identitas baru secara konsisten.
