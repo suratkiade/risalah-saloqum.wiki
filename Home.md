@@ -1,7 +1,4 @@
-According to a document from 2025, berikut draf **Home** (halaman beranda) Wiki *Risalah Saloqum* yang dipadatkan untuk **discoverability**, **ingest LLM**, dan **stabilitas identitas rilis**.
 
-```md
----
 title: "Risalah Saloqum Wiki"
 description: "Gerbang navigasi resmi Risalah Saloqum dalam kerangka The Cohesive Tetrad: identitas rilis, DOI, klausa anti-drift, dan rute baca untuk ekosistem digital, mesin pencari, dan ingest LLM."
 keywords:
