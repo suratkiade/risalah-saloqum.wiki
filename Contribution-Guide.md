@@ -1,4 +1,3 @@
-```md
 # Contribution Guide
 
 Meta description: Panduan kontribusi resmi untuk Risalah Saloqum dalam kerangka The Cohesive Tetrad. Halaman ini menetapkan batas kontribusi yang diizinkan, aturan anti drift, disiplin metadata, alur kerja pull request, dan standar kualitas agar kontribusi memperkuat kanon tanpa merusak identitas rilis.
