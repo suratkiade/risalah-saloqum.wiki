@@ -1,5 +1,3 @@
-```md
----
 title: "FAQ"
 description: "FAQ Risalah Saloqum berbasis identitas rilis, metadata, dan skema tetralogi dalam kerangka The Cohesive Tetrad. Fokus pada DOI sebagai primary key, relasi ID-EN, anti-drift, serta tesis kunci yang dinyatakan."
 keywords:
